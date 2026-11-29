@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jagadesh R — SEO Specialist &amp; Digital Marketer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,900;1,500;1,600&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0A0D14;
+    --bg-2:#0D1119;
+    --panel:#11151F;
+    --surface:rgba(255,255,255,0.035);
+    --surface-strong:rgba(255,255,255,0.06);
+    --border:rgba(255,255,255,0.09);
+    --border-strong:rgba(212,175,106,0.35);
+    --text:#F4F1E8;
+    --text-soft:#A8AEBD;
+    --muted:#6B7180;
+    --gold:#D4AF6A;
+    --gold-bright:#E8C988;
+    --gold-soft:rgba(212,175,106,0.12);
+    --gold-border:rgba(212,175,106,0.28);
+    --emerald:#3FCB8E;
+    --link:#7FAEFF;
+    --radius:16px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html,body{width:100%; max-width:100%;}
+  html{scroll-behavior:smooth;}
+  [id]{scroll-margin-top:96px;}
+  body{
+    margin:0;
+    position:relative;
+    background:
+      radial-gradient(900px 500px at 82% -8%, rgba(212,175,106,0.10), transparent 60%),
+      radial-gradient(700px 500px at -10% 20%, rgba(212,175,106,0.05), transparent 55%),
+      var(--bg);
+    color: var(--text) !important;
+    font-family:'Inter',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";
+    position:fixed; inset:0; z-index:1; pointer-events:none;
+    opacity:.5; mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
+  }
+  ::selection{background:var(--gold); color: #11151F !important;}
+  :focus-visible{outline:1.5px solid var(--gold); outline-offset:3px;}
+  ::-webkit-scrollbar{width:10px;}
+  ::-webkit-scrollbar-track{background:var(--bg);}
+  ::-webkit-scrollbar-thumb{background:#2a2d36; border-radius:8px;}
+  ::-webkit-scrollbar-thumb:hover{background:var(--gold);}
+
+  h1,h2,h3{font-family:'Fraunces',serif; margin:0; letter-spacing:-0.01em; font-weight:600; color: var(--text) !important;}
+  h4{font-family:'Space Grotesk',sans-serif; margin:0; letter-spacing:-0.01em; color: var(--text) !important;}
+  h5{margin:0;}
+  p{margin:0;}
+  a{color: inherit !important; text-decoration:none;}
+  .mono{font-family:'IBM Plex Mono',monospace;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 28px; position:relative; z-index:2;}
+  .accent-serif{font-family:'Fraunces',serif; font-style:italic; color: var(--gold) !important; font-weight:500;}
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;
+    color: var(--gold) !important;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:14px;
+    text-transform:lowercase;
+    letter-spacing:.03em;
+  }
+  .eyebrow::before{content:"◆"; font-size:8px; color: var(--gold) !important;}
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:13px 24px;
+    border-radius:999px;
+    font-weight:600;
+    font-size:14.5px;
+    cursor:pointer;
+    border:1.5px solid transparent;
+    transition:all .25s ease;
+  }
+  .btn-solid{background:linear-gradient(135deg, var(--gold-bright), var(--gold)); color: #15110A !important; box-shadow:0 8px 24px -8px rgba(212,175,106,0.5);}
+  .btn-solid:hover{transform:translateY(-2px); box-shadow:0 14px 30px -8px rgba(212,175,106,0.65);}
+  .btn-ghost{background:transparent; color: var(--text) !important; border-color:var(--border-strong);}
+  .btn-ghost:hover{background:var(--gold-soft); border-color:var(--gold); color: var(--gold-bright) !important;}
+
+  /* NAV */
+  header{
+    position:sticky; top:0; z-index:50;
+    backdrop-filter:blur(16px) saturate(140%);
+    background:rgba(10,13,20,0.72);
+    border-bottom:1px solid var(--border);
+  }
+  nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 28px; max-width:var(--maxw); margin:0 auto;
+  }
+  .logo{
+    font-family:'IBM Plex Mono',monospace;
+    font-weight:500; font-size:15px;
+    display:flex; align-items:center; gap:8px;
+    color: var(--text) !important;
+  }
+  .logo .dot{width:7px;height:7px;border-radius:50%;background:var(--gold); box-shadow:0 0 10px var(--gold);}
+  .nav-links{display:flex; gap:26px; font-size:13.5px; font-weight:500;}
+  .nav-links a{position:relative; color: var(--text-soft) !important; white-space:nowrap;}
+  .nav-links a:hover{color: var(--gold-bright) !important;}
+  .nav-cta{display:flex; align-items:center; gap:14px;}
+  .nav-cta .btn{padding:10px 20px; font-family:'IBM Plex Mono',monospace; font-size:13px; white-space:nowrap;}
+  .burger{display:none; flex-direction:column; gap:5px; cursor:pointer; background:none; border:none; padding:4px;}
+  .burger span{width:22px; height:2px; background:var(--text); display:block;}
+
+  /* HERO */
+  .hero{padding:100px 0 64px; position:relative;}
+  .hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:56px; align-items:center;}
+  .hero h1{font-size:clamp(40px,5.2vw,64px); line-height:1.05; font-weight:600;}
+  .hero p.sub{margin-top:22px; font-size:17px; line-height:1.65; color: var(--text-soft) !important; max-width:480px;}
+  .hero-ctas{display:flex; gap:14px; margin-top:34px;}
+
+  .serp-card{
+    position:relative;
+    background:linear-gradient(165deg, var(--surface-strong), var(--surface));
+    backdrop-filter:blur(20px);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    box-shadow:0 30px 60px -30px rgba(0,0,0,0.7), 0 0 0 1px rgba(212,175,106,0.06) inset;
+    padding:22px;
+  }
+  .serp-card::before{
+    content:""; position:absolute; inset:-60px; z-index:-1;
+    background:radial-gradient(circle at 70% 30%, rgba(212,175,106,0.20), transparent 60%);
+    filter:blur(10px);
+  }
+  .serp-bar{
+    display:flex; align-items:center; gap:10px;
+    border:1px solid var(--border);
+    background:rgba(255,255,255,0.02);
+    border-radius:999px;
+    padding:11px 18px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13.5px;
+    color: var(--text-soft) !important;
+  }
+  .serp-bar svg{flex-shrink:0; color: var(--gold) !important;}
+  #typed{color: var(--text) !important; white-space:nowrap; overflow:hidden;}
+  #typed::after{content:"|"; color: var(--gold) !important; animation:blink 1s steps(1) infinite;}
+  @keyframes blink{50%{opacity:0;}}
+  .serp-divider{height:1px; background:var(--border); margin:18px 0;}
+  .serp-result{display:flex; gap:14px; padding:16px; border-radius:12px; background:var(--gold-soft); border:1px solid var(--gold-border);}
+  .serp-result .badge{
+    flex-shrink:0; width:40px; height:40px; border-radius:10px;
+    background:linear-gradient(135deg, var(--gold-bright), var(--gold)); color: #15110A !important;
+    display:flex; align-items:center; justify-content:center;
+    font-family:'IBM Plex Mono',monospace; font-weight:600; font-size:13px;
+  }
+  .serp-result .url{font-family:'IBM Plex Mono',monospace; font-size:11.5px; color: var(--gold-bright) !important; margin-bottom:3px;}
+  .serp-result h4{font-size:15px; color: var(--link) !important; font-family:'Inter',sans-serif; font-weight:600;}
+  .serp-result p{font-size:12.5px; color: var(--text-soft) !important; margin-top:4px; line-height:1.4;}
+  .serp-fakes{margin-top:12px; display:flex; flex-direction:column; gap:9px;}
+  .serp-fake{height:8px; background:var(--border); border-radius:4px; opacity:.7;}
+  .serp-fake.w1{width:92%;} .serp-fake.w2{width:78%;} .serp-fake.w3{width:85%;}
+
+  /* MARQUEE */
+  .marquee-wrap{border-top:1px solid var(--border); border-bottom:1px solid var(--border); padding:24px 0; overflow:hidden; background:rgba(255,255,255,0.015);}
+  .marquee{display:flex; gap:0; white-space:nowrap; animation:scroll 30s linear infinite; width:max-content; align-items:center;}
+  @keyframes scroll{from{transform:translateX(0);} to{transform:translateX(-50%);}}
+  .marquee span{font-family:'IBM Plex Mono',monospace; font-size:13.5px; color: var(--text-soft) !important; letter-spacing:.04em; padding:0 32px; position:relative;}
+  .marquee span::after{content:"◆"; color: var(--gold) !important; font-size:7px; position:absolute; right:0; top:50%; transform:translateY(-50%);}
+
+  section{padding:96px 0; position:relative; z-index:2;}
+  .section-head{max-width:620px; margin-bottom:48px;}
+  .section-head h2{font-size:clamp(28px,3.4vw,40px);}
+  .section-head p{margin-top:16px; color: var(--text-soft) !important; font-size:16px; line-height:1.6;}
+
+  /* ABOUT */
+  .about-grid{display:grid; grid-template-columns:1fr 1fr; gap:60px;}
+  .about-grid h2{font-size:28px; margin-bottom:18px;}
+  .about-grid p.bio{font-size:16.5px; line-height:1.8; color: var(--text-soft) !important;}
+  .chips{display:flex; flex-wrap:wrap; gap:9px; margin-top:24px;}
+  .chip{
+    font-family:'IBM Plex Mono',monospace; font-size:12.5px;
+    padding:7px 14px; border:1px solid var(--border); border-radius:999px;
+    background:var(--surface); color: var(--text-soft) !important;
+  }
+  .timeline{display:flex; flex-direction:column;}
+  .tl-item{
+    display:grid; grid-template-columns:90px 1fr; gap:18px;
+    padding:18px 0; border-bottom:1px solid var(--border);
+  }
+  .tl-item:first-child{padding-top:0;}
+  .tl-date{font-family:'IBM Plex Mono',monospace; font-size:12.5px; color: var(--gold) !important;}
+  .tl-role{font-weight:600; font-size:15.5px; color: var(--text) !important;}
+  .tl-co{color: var(--muted) !important; font-size:13.5px; margin-top:2px;}
+
+  /* SERVICES */
+  .services-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:16px;}
+  .svc-card{
+    background:var(--surface); border:1px solid var(--border); border-radius:var(--radius);
+    padding:26px 22px; transition:transform .25s ease, border-color .25s ease, background .25s ease;
+  }
+  .svc-card:hover{transform:translateY(-4px); border-color:var(--gold-border); background:var(--surface-strong);}
+  .svc-num{font-family:'IBM Plex Mono',monospace; font-size:12px; color: var(--gold) !important;}
+  .svc-card h4{font-size:16.5px; margin-top:12px;}
+  .svc-card p{font-size:13.5px; color: var(--text-soft) !important; margin-top:9px; line-height:1.55;}
+
+  /* CASE STUDY */
+  .cs-meta{display:flex; gap:22px; flex-wrap:wrap; margin-top:8px; font-family:'IBM Plex Mono',monospace; font-size:12.5px; color: var(--muted) !important;}
+  .cs-meta span b{color: var(--text) !important; font-weight:500;}
+  .cs-hero-stats{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:36px 0 48px;}
+  .cs-stat{
+    background:radial-gradient(140% 140% at 25% -20%, rgba(212,175,106,0.16), transparent 60%), var(--panel);
+    border:1px solid var(--border); border-radius:var(--radius); padding:28px 22px; text-align:center;
+  }
+  .cs-stat .num{font-family:'Fraunces',serif; font-weight:600; font-size:clamp(24px,2.6vw,32px); color: var(--text) !important;}
+  .cs-stat .num .arrow{color: var(--gold) !important;}
+  .cs-stat .lbl{font-size:12.5px; color: var(--text-soft) !important; margin-top:8px;}
+  .cs-compare-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:18px;}
+  .cs-card{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:24px;}
+  .cs-card h4{font-size:15px; margin-bottom:16px; color: var(--text) !important;}
+  .cs-row{display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px solid var(--border); font-size:13.5px; color: var(--text-soft) !important;}
+  .cs-row:last-child{border-bottom:none;}
+  .cs-row .vals{font-family:'IBM Plex Mono',monospace; font-size:12.5px; display:flex; align-items:center; gap:6px;}
+  .cs-row .vals .before{color: var(--muted) !important; text-decoration:line-through;}
+  .cs-row .vals .after{color: var(--gold) !important; font-weight:600;}
+  .cs-traffic{background:var(--gold-soft); border:1px solid var(--gold-border); border-radius:var(--radius); padding:24px; display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-bottom:36px;}
+  .cs-traffic .t-item{text-align:center;}
+  .cs-traffic .t-item .num{font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:22px; color: var(--text) !important;}
+  .cs-traffic .t-item .lbl{font-size:12px; color: var(--text-soft) !important; margin-top:4px;}
+  .cs-shots-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-bottom:36px;}
+  .cs-shot{
+    aspect-ratio:4/3; border:1.5px dashed var(--border); border-radius:12px;
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px;
+    color: var(--muted) !important; font-size:12.5px; text-align:center; padding:10px;
+  }
+  .cs-shot svg{opacity:.6; color: var(--gold) !important;}
+  .cs-footer-grid{display:grid; grid-template-columns:1fr 1fr; gap:30px;}
+  .cs-tools .chips{margin-top:14px;}
+  .cs-takeaways ul{list-style:none; padding:0; margin:14px 0 0; display:flex; flex-direction:column; gap:10px;}
+  .cs-takeaways li{display:flex; gap:10px; font-size:13.5px; color: var(--text-soft) !important; line-height:1.5;}
+  .cs-takeaways li::before{content:"✓"; color: var(--gold) !important; font-weight:700; flex-shrink:0;}
+
+  .proj-tag{
+    display:inline-block; font-size:11.5px; color: var(--gold) !important; background:var(--gold-soft);
+    border:1px solid var(--gold-border); padding:5px 11px; border-radius:999px; text-transform:lowercase;
+  }
+  .proj-grid{display:flex; flex-direction:column; gap:14px;}
+  .proj-card{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; transition:border-color .25s ease;}
+  .proj-card.open{border-color:var(--gold-border);}
+  .proj-head{display:flex; justify-content:space-between; align-items:flex-start; gap:18px; padding:26px; cursor:pointer;}
+  .proj-head h4{font-size:18px; margin-top:10px; color: var(--text) !important;}
+  .proj-overview{font-size:14px; color: var(--text-soft) !important; margin-top:8px; max-width:560px; line-height:1.55;}
+  .proj-toggle{
+    font-family:'IBM Plex Mono',monospace; font-size:18px; color: var(--gold) !important; flex-shrink:0;
+    width:32px; height:32px; border:1px solid var(--border); border-radius:50%;
+    display:flex; align-items:center; justify-content:center; transition:transform .25s ease;
+  }
+  .proj-card.open .proj-toggle{transform:rotate(45deg); border-color:var(--gold-border);}
+  .proj-body{max-height:0; overflow:hidden; transition:max-height .35s ease; padding:0 26px;}
+  .proj-card.open .proj-body{padding-bottom:28px;}
+  .proj-cols{display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-bottom:20px;}
+  .proj-cols h5, .proj-body > h5{font-size:13px; font-family:'IBM Plex Mono',monospace; color: var(--gold) !important; text-transform:lowercase; margin-bottom:10px;}
+  .proj-cols ul{margin:0; padding-left:18px; font-size:13.5px; color: var(--text-soft) !important; line-height:1.7;}
+  .check-list{list-style:none; padding:0; margin:0 0 18px; display:flex; flex-direction:column; gap:8px;}
+  .check-list li{display:flex; gap:9px; font-size:13.5px; color: var(--text-soft) !important;}
+  .check-list li::before{content:"✓"; color: var(--gold) !important; font-weight:700;}
+  .stat-pills{display:flex; flex-wrap:wrap; gap:9px; margin-bottom:6px;}
+  .stat-pill{
+    font-size:12.5px; color: var(--text-soft) !important; background:rgba(255,255,255,0.02); border:1px solid var(--border);
+    padding:7px 12px; border-radius:999px;
+  }
+  .stat-pill b{color: var(--gold-bright) !important; font-family:'IBM Plex Mono',monospace; font-weight:600;}
+  .ai-box{
+    background:var(--gold-soft); border:1px solid var(--gold-border); border-radius:12px; padding:18px 20px; margin-bottom:20px;
+  }
+  .ai-box .ai-tag{font-family:'IBM Plex Mono',monospace; font-size:11.5px; color: var(--gold-bright) !important; text-transform:lowercase; margin-bottom:8px; display:block;}
+  .ai-box ul{margin:0; padding-left:18px; font-size:13.5px; color: var(--text-soft) !important; line-height:1.7; columns:2;}
+  .takeaway-line{font-size:13.5px; color: var(--text-soft) !important; font-style:italic; border-left:2px solid var(--gold); padding-left:14px; margin-top:18px; line-height:1.6;}
+
+  /* PROCESS */
+  .process-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px; position:relative;}
+  .proc-card{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:32px 26px; transition:border-color .25s ease;}
+  .proc-card:hover{border-color:var(--gold-border);}
+  .proc-num{font-family:'Fraunces',serif; font-size:36px; font-weight:600; color: transparent !important; -webkit-text-stroke:1.5px var(--gold);}
+  .proc-card h3{font-size:19px; margin-top:14px;}
+  .proc-card p{font-size:14px; color: var(--text-soft) !important; margin-top:10px; line-height:1.6;}
+
+  /* STATS */
+  .stats-band{
+    background:radial-gradient(160% 160% at 20% -20%, rgba(212,175,106,0.16), transparent 60%), var(--panel);
+    border:1px solid var(--border); border-radius:20px; padding:54px 40px; display:grid; grid-template-columns:repeat(3,1fr); gap:30px;
+  }
+  .stat h3{font-size:44px; color: var(--text) !important; font-family:'Fraunces',serif; font-weight:600;}
+  .stat h3 .up{color: var(--gold) !important; font-size:22px;}
+  .stat p{color: var(--text-soft) !important; font-size:13.5px; margin-top:8px;}
+
+  /* TESTIMONIALS */
+  .testi-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
+  .testi-card{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:28px;}
+  .stars{color: var(--gold) !important; font-size:13px; margin-bottom:14px; letter-spacing:2px;}
+  .testi-card p.quote{font-size:14.5px; line-height:1.65; color: var(--text-soft) !important;}
+  .testi-who{display:flex; align-items:center; gap:10px; margin-top:20px;}
+  .testi-avatar{width:38px; height:38px; border-radius:50%; background:var(--gold-soft); display:flex; align-items:center; justify-content:center; font-family:'IBM Plex Mono',monospace; font-size:13px; color: var(--gold-bright) !important; font-weight:600;}
+  .testi-who h5{font-size:14px; color: var(--text) !important;}
+  .testi-who span{font-size:12px; color: var(--muted) !important;}
+  .placeholder-note{margin-top:18px; font-size:12.5px; color: var(--muted) !important; font-family:'IBM Plex Mono',monospace;}
+
+  /* FAQ */
+  .faq-item{border-bottom:1px solid var(--border); padding:22px 0;}
+  .faq-q{display:flex; justify-content:space-between; align-items:center; cursor:pointer; font-weight:600; font-size:16px; color: var(--text) !important;}
+  .faq-q .plus{font-family:'IBM Plex Mono',monospace; color: var(--gold) !important; font-size:18px; transition:transform .25s ease;}
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .3s ease;}
+  .faq-a p{padding-top:14px; font-size:14.5px; color: var(--text-soft) !important; line-height:1.6; max-width:680px;}
+
+  /* CTA / FOOTER */
+  .cta-band{
+    background:radial-gradient(120% 160% at 50% -30%, rgba(212,175,106,0.22), transparent 60%), var(--panel);
+    border:1px solid var(--border);
+    border-radius:24px; padding:68px 50px; text-align:center; position:relative; overflow:hidden;
+  }
+  .cta-band .eyebrow{justify-content:center; color: var(--gold) !important;}
+  .cta-band h2{color: var(--text) !important; font-size:clamp(26px,3.6vw,38px); max-width:640px; margin:0 auto; line-height:1.3;}
+  .cta-band .btn-solid{margin-top:30px;}
+  footer{padding:44px 0; border-top:1px solid var(--border); position:relative; z-index:2;}
+  .foot-grid{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; font-size:13.5px; color: var(--muted) !important;}
+  .foot-links{display:flex; gap:22px;}
+  .foot-links a:hover{color: var(--gold-bright) !important;}
+
+  .reveal{opacity:0; transform:translateY(18px); transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  @media(max-width:1180px){
+    .nav-links{display:none;}
+    .nav-links.mobile-open{
+      display:flex; flex-direction:column; gap:4px;
+      position:absolute; top:100%; left:0; right:0;
+      background:rgba(10,13,20,0.97); backdrop-filter:blur(16px);
+      border-bottom:1px solid var(--border);
+      padding:18px 28px 26px;
+    }
+    .nav-links.mobile-open a{padding:10px 0; border-bottom:1px solid var(--border);}
+    .nav-links.mobile-open a:last-child{border-bottom:none;}
+    .burger{display:flex;}
+  }
+  @media(max-width:920px){
+    .hero-grid{grid-template-columns:1fr;}
+    .about-grid{grid-template-columns:1fr; gap:36px;}
+    .services-grid{grid-template-columns:repeat(2,1fr);}
+    .process-grid{grid-template-columns:1fr;}
+    .stats-band{grid-template-columns:1fr; text-align:center;}
+    .testi-grid{grid-template-columns:1fr;}
+    .cs-hero-stats{grid-template-columns:1fr;}
+    .cs-compare-grid{grid-template-columns:1fr;}
+    .cs-traffic{grid-template-columns:repeat(2,1fr);}
+    .cs-shots-grid{grid-template-columns:repeat(2,1fr);}
+    .cs-footer-grid{grid-template-columns:1fr;}
+    .proj-cols{grid-template-columns:1fr;}
+    .ai-box ul{columns:1;}
+  }
+  @media(max-width:560px){
+    .services-grid{grid-template-columns:1fr;}
+    .cta-band{padding:48px 24px;}
+    section{padding:64px 0;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo"><span class="dot"></span>jagadesh<span style="color:var(--muted)">.r</span></div>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#case-study">Case Studies</a>
+      <a href="#process">Process</a>
+      <a href="#experience">Experience</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-solid mono" style="font-family:'IBM Plex Mono',monospace; font-size:13px; padding:10px 18px;">Book a call</a>
+      <button class="burger" id="burgerBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">seo specialist · digital marketer</div>
+        <h1>Ranking your<br>business where it<br><span class="accent">actually matters.</span></h1>
+        <p class="sub">I'm Jagadesh — I help businesses grow organic visibility and qualified traffic through technical SEO, search-optimised content, and performance-driven ad campaigns.</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-solid">Book a free call</a>
+          <a href="#case-study" class="btn btn-ghost">See my work</a>
+        </div>
+      </div>
+      <div class="serp-card reveal">
+        <div class="serp-bar">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <span id="typed"></span>
+        </div>
+        <div class="serp-divider"></div>
+        <div class="serp-result">
+          <div class="badge">JR</div>
+          <div>
+            <div class="url">jagadesh-r.dev</div>
+            <h4>Jagadesh R — SEO Specialist</h4>
+            <p>Technical SEO, content strategy &amp; paid search — turning search visibility into measurable growth.</p>
+          </div>
+        </div>
+        <div class="serp-fakes">
+          <div class="serp-fake w1"></div>
+          <div class="serp-fake w2"></div>
+          <div class="serp-fake w3"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee" id="marquee">
+      <span>Janitri Innovations</span><span>Vivekananda Health Global</span><span>Trouw Nutrition</span><span>GreenLeaf Co</span><span>Masira</span>
+      <span>Janitri Innovations</span><span>Vivekananda Health Global</span><span>Trouw Nutrition</span><span>GreenLeaf Co</span><span>Masira</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="eyebrow">meet jagadesh</div>
+        <h2 style="font-size:30px; margin-bottom:18px;">SEO &amp; growth, built on data — not guesswork.</h2>
+        <p class="bio">I'm an SEO Specialist and Digital Marketer focused on driving growth through SEO, SEO blog writing, and paid advertising. I help businesses increase online visibility, attract qualified traffic, and generate leads through data-driven strategies, search-optimised content, and high-performing ad campaigns. My core strengths are technical SEO, on-page SEO, keyword research, content strategy, and Google Ads.</p>
+        <div class="chips">
+          <span class="chip">Search Engine Optimisation</span>
+          <span class="chip">SEO Blog Writing</span>
+          <span class="chip">Meta Ads</span>
+          <span class="chip">Google Ads</span>
+          <span class="chip">Hotstar Ads</span>
+          <span class="chip">Social Media Marketing</span>
+          <span class="chip">WordPress Web Design</span>
+          <span class="chip">Graphics Design</span>
+          <span class="chip">Video Editing</span>
+        </div>
+      </div>
+      <div class="reveal" id="experience">
+        <div class="eyebrow">experience</div>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-date mono">Currently</div>
+            <div><div class="tl-role">Freelance</div><div class="tl-co">GreenLeaf Co</div></div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date mono">2026–Present</div>
+            <div><div class="tl-role">SEO Specialist</div><div class="tl-co">Janitri Innovations</div></div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date mono">2024–26</div>
+            <div><div class="tl-role">SEO &amp; SEM Specialist</div><div class="tl-co">Vivekananda Health Global</div></div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date mono">2023–24</div>
+            <div><div class="tl-role">SEO Executive</div><div class="tl-co">Trouw Nutrition</div></div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date mono">2023</div>
+            <div><div class="tl-role">SEO Intern</div><div class="tl-co">Masira</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="section-head reveal">
+      <div class="eyebrow">services</div>
+      <h2>Where I move the needle</h2>
+      <p>Full-funnel search and content support — from technical audits to the campaigns that turn traffic into leads.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card reveal"><div class="svc-num mono">01</div><h4>SEO Strategy</h4><p>Roadmaps built on audits, competitor gaps, and real search demand.</p></div>
+      <div class="svc-card reveal"><div class="svc-num mono">02</div><h4>SEO Blog Writing</h4><p>Search-optimised content that ranks and reads well for humans first.</p></div>
+      <div class="svc-card reveal"><div class="svc-num mono">03</div><h4>Technical SEO</h4><p>Crawlability, site speed, structured data — the foundation rankings sit on.</p></div>
+      <div class="svc-card reveal"><div class="svc-num mono">04</div><h4>Meta &amp; Google Ads</h4><p>Paid campaigns tuned for qualified leads, not just clicks.</p></div>
+      <div class="svc-card reveal"><div class="svc-num mono">05</div><h4>Content Marketing</h4><p>Editorial calendars and topic clusters that compound over time.</p></div>
+      <div class="svc-card reveal"><div class="svc-num mono">06</div><h4>AEO / GEO Optimisation</h4><p>Positioning content to surface in AI and answer-engine results.</p></div>
+      <div class="svc-card reveal"><div class="svc-num mono">07</div><h4>Programmatic SEO</h4><p>Scaled, templated pages for long-tail keyword coverage.</p></div>
+      <div class="svc-card reveal"><div class="svc-num mono">08</div><h4>Site Audits</h4><p>Full health checks across crawl, content, and conversion gaps.</p></div>
+    </div>
+  </section>
+
+  <!-- CASE STUDY -->
+  <section id="case-study">
+    <div class="section-head reveal">
+      <div class="eyebrow">projects / case studies</div>
+      <h2>Selected work across SEO, local SEO, paid ads &amp; content</h2>
+      <p>A look at how the strategy plays out in practice — from technical fixes to revenue-driving ad campaigns.</p>
+    </div>
+
+    <div class="proj-tag mono reveal">featured · technical seo</div>
+    <div class="reveal" style="margin-top:10px;">
+      <h3 style="font-size:24px;">Driving organic growth through technical SEO &amp; content optimisation</h3>
+      <p style="color:var(--text-soft) !important; margin-top:8px;">Animal nutrition &amp; aquaculture industry — Trouw and Skretting.</p>
+      <div class="cs-meta">
+        <span>Client <b>Trouw &amp; Skretting</b></span>
+        <span>Duration <b>Mar 2024 – May 2024</b></span>
+        <span>Focus <b>Technical SEO · Content</b></span>
+      </div>
+    </div>
+
+    <div class="cs-hero-stats">
+      <div class="cs-card cs-stat reveal">
+        <div class="num">523 <span class="arrow">→</span> 84</div>
+        <div class="lbl">Technical SEO errors</div>
+      </div>
+      <div class="cs-card cs-stat reveal">
+        <div class="num">120+</div>
+        <div class="lbl">Keywords with increased visibility</div>
+      </div>
+      <div class="cs-card cs-stat reveal">
+        <div class="num">15K</div>
+        <div class="lbl">Page views generated</div>
+      </div>
+    </div>
+
+    <div class="reveal" style="margin-bottom:18px; font-weight:600; font-size:15px;">Before / after results</div>
+    <div class="cs-compare-grid">
+      <div class="cs-card reveal">
+        <h4>Technical SEO</h4>
+        <div class="cs-row"><span>Technical errors</span><span class="vals"><span class="before">523</span> → <span class="after">84</span></span></div>
+        <div class="cs-row"><span>Meta title errors</span><span class="vals"><span class="before">92</span> → <span class="after">6</span></span></div>
+        <div class="cs-row"><span>Meta description errors</span><span class="vals"><span class="before">251</span> → <span class="after">2</span></span></div>
+      </div>
+      <div class="cs-card reveal">
+        <h4>PageSpeed</h4>
+        <div class="cs-row"><span>Desktop performance</span><span class="vals"><span class="before">58</span> → <span class="after">86</span></span></div>
+        <div class="cs-row"><span>Mobile performance</span><span class="vals"><span class="before">40</span> → <span class="after">63</span></span></div>
+        <div class="cs-row"><span>SEO score</span><span class="vals"><span class="before">50</span> → <span class="after">85</span></span></div>
+      </div>
+      <div class="cs-card reveal">
+        <h4>Keyword growth</h4>
+        <div class="cs-row"><span>Top 10 rankings</span><span class="vals"><span class="before">28</span> → <span class="after">45</span></span></div>
+        <div class="cs-row"><span>Top 20 rankings</span><span class="vals"><span class="before">42</span> → <span class="after">64</span></span></div>
+      </div>
+    </div>
+
+    <div class="cs-traffic reveal">
+      <div class="t-item"><div class="num">15,000</div><div class="lbl">Page views</div></div>
+      <div class="t-item"><div class="num">2,500</div><div class="lbl">Total users</div></div>
+      <div class="t-item"><div class="num">65.79%</div><div class="lbl">Engagement rate</div></div>
+      <div class="t-item"><div class="num">120+</div><div class="lbl">Tracked keywords</div></div>
+    </div>
+
+    <div class="reveal" style="margin-bottom:18px; font-weight:600; font-size:15px;">Screenshots</div>
+    <div class="cs-shots-grid">
+      <div class="cs-shot reveal"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 16l5-5 4 4 5-6 4 5"/></svg>Ahrefs audit screenshot</div>
+      <div class="cs-shot reveal"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>PageSpeed score</div>
+      <div class="cs-shot reveal"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 17l5-5 4 4 8-8"/></svg>Keyword ranking report</div>
+      <div class="cs-shot reveal"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="10" width="4" height="10"/><rect x="10" y="6" width="4" height="14"/><rect x="17" y="3" width="4" height="17"/></svg>Google Analytics</div>
+    </div>
+
+    <div class="cs-footer-grid">
+      <div class="cs-card cs-tools reveal">
+        <h4 style="margin-bottom:4px;">Tools used</h4>
+        <div class="chips">
+          <span class="chip">Ahrefs</span>
+          <span class="chip">Google Search Console</span>
+          <span class="chip">Google Analytics 4</span>
+          <span class="chip">PageSpeed Insights</span>
+          <span class="chip">Google Sheets</span>
+        </div>
+      </div>
+      <div class="cs-card cs-takeaways reveal">
+        <h4>Key takeaways</h4>
+        <ul>
+          <li>Reduced technical SEO issues by 84%</li>
+          <li>Improved website health and crawlability</li>
+          <li>Increased keyword visibility across competitive industry terms</li>
+          <li>Improved page speed and SEO scores</li>
+          <li>Established a scalable content marketing framework</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" style="margin:56px 0 22px; font-weight:600; font-size:15px;">More case studies — click to expand</div>
+    <div class="proj-grid">
+
+      <div class="proj-card reveal">
+        <div class="proj-head">
+          <div>
+            <div class="proj-tag mono">seo</div>
+            <h4>SEO Growth for Vivekananda Health Global</h4>
+            <p class="proj-overview">Improved organic visibility, site performance, and search rankings for an Ayurveda and Integrative Medicine center.</p>
+          </div>
+          <span class="proj-toggle">+</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-cols">
+            <div>
+              <h5>Challenges</h5>
+              <ul><li>Low organic visibility</li><li>Limited keyword rankings</li><li>Technical SEO issues</li><li>Healthcare content needed specialised optimisation</li></ul>
+            </div>
+            <div>
+              <h5>Strategy</h5>
+              <ul><li>Keyword research</li><li>Blog &amp; on-page optimisation</li><li>Meta title &amp; description optimisation</li><li>Search Console monitoring</li><li>PageSpeed optimisation</li></ul>
+            </div>
+          </div>
+          <h5>Results</h5>
+          <ul class="check-list">
+            <li>Increased organic traffic</li>
+            <li>Improved search visibility</li>
+            <li>Better Core Web Vitals performance</li>
+            <li>More indexed pages and keyword rankings</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">Google Search Console</span>
+            <span class="chip">GA4</span>
+            <span class="chip">PageSpeed Insights</span>
+            <span class="chip">Ahrefs</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-head">
+          <div>
+            <div class="proj-tag mono">local seo</div>
+            <h4>Local SEO &amp; Google Business Profile Optimisation</h4>
+            <p class="proj-overview">Managed and optimised Google Business Profiles for HRBR and HSR Layout branches to grow local visibility and patient inquiries.</p>
+          </div>
+          <span class="proj-toggle">+</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-cols">
+            <div>
+              <h5>Challenges</h5>
+              <ul><li>Low local visibility</li><li>Need for more calls and appointment inquiries</li><li>Limited Google Maps engagement</li></ul>
+            </div>
+            <div>
+              <h5>Strategy</h5>
+              <ul><li>GBP optimisation</li><li>Service updates</li><li>Weekly Google Posts</li><li>Review management</li><li>Local keyword targeting &amp; tracking</li></ul>
+            </div>
+          </div>
+          <h5>Results</h5>
+          <ul class="check-list">
+            <li>Increased calls</li>
+            <li>Increased direction requests</li>
+            <li>Increased website clicks</li>
+            <li>Better local search visibility</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">Google Business Profile</span>
+            <span class="chip">Google Search Console</span>
+            <span class="chip">Google Analytics</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-head">
+          <div>
+            <div class="proj-tag mono">paid ads</div>
+            <h4>Meta Ads Lead Generation Campaigns</h4>
+            <p class="proj-overview">Built and managed Meta Ads campaigns to drive treatment inquiries and course enrollments for Ayurveda programs.</p>
+          </div>
+          <span class="proj-toggle">+</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-cols">
+            <div>
+              <h5>Campaigns managed</h5>
+              <ul><li>ANTTC</li><li>Migraine treatment</li><li>Ayurveda Science of Life</li><li>PCOS campaign</li></ul>
+            </div>
+            <div>
+              <h5>Strategy</h5>
+              <ul><li>Audience targeting</li><li>Creative testing</li><li>WhatsApp lead generation</li><li>Conversion tracking &amp; optimisation</li></ul>
+            </div>
+          </div>
+          <h5>Results</h5>
+          <div class="stat-pills">
+            <span class="stat-pill"><b>38</b> conversations</span>
+            <span class="stat-pill"><b>₹50,000</b> revenue</span>
+            <span class="stat-pill"><b>1354%</b> ROAS (ANTTC)</span>
+            <span class="stat-pill"><b>₹97</b> CPL</span>
+            <span class="stat-pill"><b>1554%</b> ROAS (Ayurveda Science of Life)</span>
+            <span class="stat-pill"><b>118%</b> ROAS (Migraine)</span>
+            <span class="stat-pill"><b>₹14,850</b> total ad spend</span>
+          </div>
+          <div class="chips" style="margin-top:18px;">
+            <span class="chip">Meta Ads Manager</span>
+            <span class="chip">Canva</span>
+            <span class="chip">GA4</span>
+            <span class="chip">WhatsApp Business</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-head">
+          <div>
+            <div class="proj-tag mono">social &amp; content</div>
+            <h4>Social Media Growth &amp; Content Marketing</h4>
+            <p class="proj-overview">Developed educational healthcare content across Facebook and Instagram to grow engagement and brand awareness.</p>
+          </div>
+          <span class="proj-toggle">+</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-cols">
+            <div>
+              <h5>Content strategy</h5>
+              <ul><li>Ayurveda education</li><li>Patient stories</li><li>Yoga therapy content</li><li>Course promotions</li><li>Seasonal wellness campaigns</li></ul>
+            </div>
+            <div>
+              <h5>Platforms</h5>
+              <ul><li>Facebook</li><li>Instagram</li></ul>
+            </div>
+          </div>
+          <h5>Results</h5>
+          <ul class="check-list">
+            <li>Consistent content publishing</li>
+            <li>Increased engagement</li>
+            <li>Improved profile visits</li>
+            <li>Generated inquiries through organic content</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-head">
+          <div>
+            <div class="proj-tag mono">healthcare saas · geo/aeo</div>
+            <h4>Healthcare SaaS SEO — Janitri</h4>
+            <p class="proj-overview">Grew organic visibility and AI-search discoverability for a maternal &amp; fetal health monitoring technology company.</p>
+          </div>
+          <span class="proj-toggle">+</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-cols">
+            <div>
+              <h5>Challenges</h5>
+              <ul><li>On-page SEO &amp; metadata gaps</li><li>Missing image alt text</li><li>Technical SEO issues</li><li>Limited backlink authority</li><li>Need for visibility in AI search (AI Overviews, ChatGPT)</li></ul>
+            </div>
+            <div>
+              <h5>Strategy</h5>
+              <ul><li>Full technical SEO audit &amp; fixes</li><li>Header structure &amp; schema markup</li><li>XML sitemap optimisation</li><li>Healthcare &amp; maternal-care content strategy</li><li>Broken link analysis</li></ul>
+            </div>
+          </div>
+
+          <div class="ai-box">
+            <span class="ai-tag">AI search optimisation — GEO &amp; AEO</span>
+            <ul>
+              <li>Google AI Overviews visibility</li>
+              <li>ChatGPT search visibility</li>
+              <li>Conversational search queries</li>
+              <li>Entity-based search optimisation</li>
+            </ul>
+          </div>
+
+          <h5>Results</h5>
+          <ul class="check-list">
+            <li>Improved visibility across B2B and B2C healthcare searches</li>
+            <li>Growth in newly ranking keywords</li>
+            <li>Resolved critical on-page SEO issues, improved crawlability</li>
+            <li>Improved visibility within AI-powered search experiences</li>
+            <li>Strengthened entity-based content signals</li>
+          </ul>
+
+          <h5>Top keyword themes</h5>
+          <div class="chips" style="margin-bottom:20px;">
+            <span class="chip">Fetal Monitoring Devices</span>
+            <span class="chip">CTG Machine</span>
+            <span class="chip">Pregnancy Monitoring Solutions</span>
+            <span class="chip">Maternal Healthcare Technology</span>
+            <span class="chip">Labor Monitoring Systems</span>
+            <span class="chip">Hospital Monitoring Software</span>
+            <span class="chip">Remote Fetal Monitoring</span>
+            <span class="chip">Healthcare SaaS Platforms</span>
+            <span class="chip">Obstetric Monitoring Systems</span>
+          </div>
+
+          <h5>Tools used</h5>
+          <div class="chips">
+            <span class="chip">Semrush</span>
+            <span class="chip">Google Search Console</span>
+            <span class="chip">GA4</span>
+            <span class="chip">Google AI Overviews</span>
+            <span class="chip">ChatGPT</span>
+            <span class="chip">PageSpeed Insights</span>
+          </div>
+
+          <p class="takeaway-line">Through technical SEO, content optimisation, and AI search visibility strategies, Janitri strengthened its organic search presence and built a scalable foundation for long-term growth in healthcare technology.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="section-head reveal">
+      <div class="eyebrow">how I work</div>
+      <h2>Process</h2>
+      <p>Turning search visibility into measurable business growth through SEO, content, and performance marketing.</p>
+    </div>
+    <div class="process-grid">
+      <div class="proc-card reveal">
+        <div class="proc-num">01</div>
+        <h3>Discover &amp; Audit</h3>
+        <p>I start by analysing your website, search performance, target keywords, and competitors to find real opportunities for growth.</p>
+      </div>
+      <div class="proc-card reveal">
+        <div class="proc-num">02</div>
+        <h3>Strategise &amp; Execute</h3>
+        <p>From technical SEO and keyword optimisation to blog writing and Google Ads — I run the strategies built to attract and convert.</p>
+      </div>
+      <div class="proc-card reveal">
+        <div class="proc-num">03</div>
+        <h3>Measure &amp; Grow</h3>
+        <p>Using analytics and performance data, I refine campaigns continuously to improve rankings and maximise return on investment.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section>
+    <div class="stats-band reveal">
+      <div class="stat">
+        <h3><span class="up">↑</span> <span class="counter" data-target="40">0</span>+</h3>
+        <p>SEO &amp; content projects delivered</p>
+      </div>
+      <div class="stat">
+        <h3><span class="counter" data-target="96">0</span>%</h3>
+        <p>Client satisfaction rate</p>
+      </div>
+      <div class="stat">
+        <h3><span class="counter" data-target="3">0</span>+</h3>
+        <p>Years in SEO &amp; performance marketing</p>
+      </div>
+    </div>
+    <p class="placeholder-note">↳ placeholder stats — swap in your real numbers when ready.</p>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="reviews">
+    <div class="section-head reveal">
+      <div class="eyebrow">reviews</div>
+      <h2>Client feedback</h2>
+      <p>Sample layout below — drop in real quotes from clients once you have them.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="quote">Organic traffic nearly doubled within a few months of working together — the keyword strategy was spot on.</p>
+        <div class="testi-who"><div class="testi-avatar">AK</div><div><h5>Client name</h5><span>Role, Company</span></div></div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="quote">Clear reporting, fast communication, and rankings that actually moved — exactly what we needed from an SEO partner.</p>
+        <div class="testi-who"><div class="testi-avatar">RS</div><div><h5>Client name</h5><span>Role, Company</span></div></div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="quote">The audit alone uncovered issues we'd missed for years. The fixes paid for themselves within a quarter.</p>
+        <div class="testi-who"><div class="testi-avatar">MT</div><div><h5>Client name</h5><span>Role, Company</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="section-head reveal">
+      <div class="eyebrow">faq</div>
+      <h2>Answers</h2>
+      <p>Common questions about how I work and what's included.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">What services do you provide?<span class="plus">+</span></div>
+        <div class="faq-a"><p>SEO strategy, technical SEO, SEO blog writing, content marketing, Meta &amp; Google Ads, and WordPress web design.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How do I start working with you?<span class="plus">+</span></div>
+        <div class="faq-a"><p>Book a free call below — we'll talk through your goals and current performance, then I'll send over a proposal.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How long does an SEO project take to show results?<span class="plus">+</span></div>
+        <div class="faq-a"><p>Quick technical fixes can move the needle in weeks; meaningful organic growth typically builds over 3–6 months.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you work with businesses outside India?<span class="plus">+</span></div>
+        <div class="faq-a"><p>Yes — all work is remote-friendly, with async reporting and regular calls to fit your timezone.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What's your pricing structure?<span class="plus">+</span></div>
+        <div class="faq-a"><p>Pricing depends on scope — retainers for ongoing SEO, or fixed quotes for audits and one-off projects.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="cta-band reveal">
+      <div class="eyebrow">available for work</div>
+      <h2>Curious what better rankings could do for your business? Let's talk.</h2>
+      <a href="#" class="btn btn-solid">Book a free call</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <span class="mono">© 2026 Jagadesh R. All rights reserved.</span>
+    <div class="foot-links">
+      <a href="#">LinkedIn</a>
+      <a href="#">Twitter / X</a>
+      <a href="mailto:hello@example.com">hello@example.com</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  const burgerBtn = document.getElementById('burgerBtn');
+  const navLinksEl = document.getElementById('navLinks');
+  if(burgerBtn && navLinksEl){
+    burgerBtn.addEventListener('click', ()=>{
+      navLinksEl.classList.toggle('mobile-open');
+    });
+    navLinksEl.querySelectorAll('a').forEach(a=>{
+      a.addEventListener('click', ()=> navLinksEl.classList.remove('mobile-open'));
+    });
+  }
+
+  // Typed search query animation
+  const queries = [
+    "best seo specialist for my brand",
+    "who can grow my organic traffic",
+    "seo blog writer near me",
+    "technical seo audit expert"
+  ];
+  const typedEl = document.getElementById('typed');
+  let qi = 0, ci = 0, deleting = false;
+  function typeLoop(){
+    const current = queries[qi];
+    if(!deleting){
+      ci++;
+      typedEl.textContent = current.slice(0, ci);
+      if(ci === current.length){ deleting = true; setTimeout(typeLoop, 1400); return; }
+    } else {
+      ci--;
+      typedEl.textContent = current.slice(0, ci);
+      if(ci === 0){ deleting = false; qi = (qi+1) % queries.length; }
+    }
+    setTimeout(typeLoop, deleting ? 28 : 55);
+  }
+  typeLoop();
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.15});
+  revealEls.forEach(el=>io.observe(el));
+
+  // Animated counters
+  const counters = document.querySelectorAll('.counter');
+  const cio = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        const el = e.target;
+        const target = parseInt(el.dataset.target, 10);
+        let cur = 0;
+        const step = Math.max(1, Math.round(target/40));
+        const tick = ()=>{
+          cur += step;
+          if(cur >= target){ el.textContent = target; return; }
+          el.textContent = cur;
+          requestAnimationFrame(tick);
+        };
+        tick();
+        cio.unobserve(el);
+      }
+    });
+  }, {threshold:0.4});
+  counters.forEach(el=>cio.observe(el));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item=>{
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    q.addEventListener('click', ()=>{
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(o=>{
+        o.classList.remove('open');
+        o.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // Project case-study cards accordion (each opens independently)
+  document.querySelectorAll('.proj-card').forEach(card=>{
+    const head = card.querySelector('.proj-head');
+    const body = card.querySelector('.proj-body');
+    head.addEventListener('click', ()=>{
+      const isOpen = card.classList.contains('open');
+      if(isOpen){
+        card.classList.remove('open');
+        body.style.maxHeight = null;
+      } else {
+        card.classList.add('open');
+        body.style.maxHeight = body.scrollHeight + 'px';
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
